@@ -1,0 +1,17 @@
+# Entorno virtual y archivos temporales de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secretos y credenciales (nunca se suben)
+.env
+.streamlit/secrets.toml
+secrets.toml
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
